@@ -10,7 +10,9 @@ resolution: workspace
 
 # Add regular dependencies here.
 dependencies:
+  code_assets: ^2.2.0
   ffigen: ^23.0.0
+  hooks: ^2.2.0
   # path: ^1.9.0
 
 dev_dependencies:

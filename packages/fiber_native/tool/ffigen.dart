@@ -7,7 +7,7 @@ FfiGenerator getConfig([Uri? packageRoot]) {
   return FfiGenerator(
     output: Output(
       dart: DartOutput(
-        path: packageRoot.resolve('lib/generated/fiber_ffigen.dart'),
+        path: packageRoot.resolve('lib/generated/fiber_ffi.g.dart'),
       ),
       style: const DynamicLibraryBindings(
         wrapperName: 'FiberFFI',
