@@ -8,3 +8,7 @@ environment:
 workspace:
   - packages/fiber
   - packages/fiber_native
+
+dev_dependencies:
+  test: ^1.33.0
+  very_good_analysis: ^10.3.0
