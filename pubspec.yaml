@@ -1,0 +1,8 @@
+name: fiber_dart
+description: Workspace root for the Fiber Dart SDK.
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+# workspace:

@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "fiber_dart"
+  ],
+  "packages": [
+    {
+      "name": "fiber_dart",
+      "version": "0.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
