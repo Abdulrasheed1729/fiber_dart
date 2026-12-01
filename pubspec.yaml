@@ -7,3 +7,4 @@ environment:
 
 workspace:
   - packages/fiber
+  - packages/fiber_native
