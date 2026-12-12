@@ -13,6 +13,7 @@ Future<void> main(List<String> args) async {
     final code = input.config.code;
     final abiDir = switch ((code.targetOS, code.targetArchitecture)) {
       (OS.android, Architecture.arm64) => 'android/arm64-v8a',
+      (OS.android, Architecture.x64) => 'android/x86_64',
       _ => throw UnsupportedError(
         'fiber_native: unsupported target '
         '${code.targetOS}/${code.targetArchitecture}',

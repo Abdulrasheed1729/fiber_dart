@@ -3,6 +3,5 @@
 /// More dartdocs go here.
 library;
 
+export 'generated/fiber_ffi.g.dart';
 export 'src/fiber_native_base.dart';
-
-// TODO: Export any libraries intended for clients of this package.
