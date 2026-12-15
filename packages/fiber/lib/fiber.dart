@@ -3,6 +3,5 @@
 /// More dartdocs go here.
 library;
 
-export 'src/fiber_base.dart';
-
-// TODO: Export any libraries intended for clients of this package.
+export 'src/errors.dart';
+export 'src/node.dart' show FiberNodeCore, FiberStartConfig;
