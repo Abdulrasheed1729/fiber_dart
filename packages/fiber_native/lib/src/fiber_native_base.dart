@@ -1,6 +1,5 @@
-// TODO: Put public facing types in this file.
+import 'dart:ffi';
 
-/// Checks if you are awesome. Spoiler: you are.
-class Awesome {
-  bool get isAwesome => true;
-}
+import 'package:fiber_native/generated/fiber_ffi.g.dart';
+
+final fiberBindings = FiberFFI(DynamicLibrary.open('libfiber_ffi.so'));
